@@ -23,6 +23,18 @@ h2 {
     margin-bottom: 16px;
 }
 
+#carousel-imagens {
+    max-width: 100%;
+    margin: 0 auto 30px;
+    overflow: hidden;
+}
+
+#carousel-imagens img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
 .container {
     max-width: 600px;
     margin: 0 auto;
